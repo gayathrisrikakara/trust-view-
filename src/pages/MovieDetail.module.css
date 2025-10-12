@@ -1,0 +1,578 @@
+.pageContainer {
+  background: linear-gradient(180deg, #0b0f19 0%, #0a0c12 100%);
+  min-height: 100vh;
+  color: #e6e6e6;
+}
+
+.heroSection {
+  position: relative;
+  height: 24rem;
+  overflow: hidden;
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 10, 15, 0.9) 10%, rgba(0, 0, 0, 0.3) 90%);
+}
+
+.backButton {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-radius: 10px;
+}
+
+.heroContent {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 2rem;
+}
+
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .heroInner {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+.poster {
+  width: 10rem;
+  height: 15rem;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.movieInfo {
+  flex: 1;
+}
+
+.movieTitle {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.metaInfo {
+  display: flex;
+  gap: 1.5rem;
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.metaInfo div {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.starIcon {
+  color: #f5c518;
+}
+
+.ratingNumber {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.reviewCount {
+  color: #aaa;
+}
+
+.genreBadge {
+  background: rgba(100, 149, 237, 0.1);
+  color: #ffd45c;
+  border: 1px solid rgba(255, 212, 92, 0.3);
+  margin-left: 1rem;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+}
+
+.tabsSection {
+  padding: 3rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tabList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.overviewGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .overviewGrid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.synopsis {
+  color: #b0b0b0;
+  line-height: 1.6;
+}
+
+.subTitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.castList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.movieDetailsCard {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.detailList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.detailList div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.noReviews {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #b0b0b0;
+}
+
+.noReviews h3 {
+  color: #fff;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.reviewList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.reviewFormContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.reviewForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ratingStars {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.starButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.starFilled {
+  color: #f5c518;
+}
+
+.starEmpty {
+  color: #555;
+}
+
+.formButtons {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+/* Toast / Inline Message Styles */
+.inlineMessage {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  animation: fade-in 0.4s ease forwards;
+}
+
+.inlineMessageError {
+  background-color: tomato; /* error color */
+}
+
+.inlineMessageSuccess {
+  background-color: #4caf50; /* success / green */
+}
+
+/* Optional: fade-in animation reused from existing styles */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ===========================
+   MovieDetail.module.css
+   Elegant cinematic UI design
+   =========================== */
+
+.pageContainer {
+  background: linear-gradient(180deg, #0b0d17 0%, #0a0b10 100%);
+  color: #e6e9f0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ---------- Hero Section ---------- */
+.heroSection {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%) contrast(1.1);
+  transform: scale(1.02);
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 60% 80%, rgba(255, 209, 84, 0.15), transparent 60%),
+              radial-gradient(circle at 20% 20%, rgba(63, 94, 251, 0.18), transparent 50%);
+  pointer-events: none;
+}
+
+.backButton {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(20, 24, 36, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e6e9f0;
+  transition: all 0.3s ease;
+}
+
+.backButton:hover {
+  background: rgba(63, 94, 251, 0.25);
+  transform: translateY(-2px);
+}
+
+.heroContent {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+  z-index: 5;
+}
+
+.heroInner {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.poster {
+  width: 180px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  transition: transform 0.4s ease;
+}
+
+.poster:hover {
+  transform: scale(1.05);
+}
+
+.movieInfo {
+  flex: 1;
+  color: #fff;
+}
+
+.movieTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(90deg, #ffd265, #3b5efb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.metaInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.95rem;
+  color: #aab2c5;
+  margin-bottom: 0.75rem;
+}
+
+.metaInfo div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.starIcon {
+  color: #ffd265;
+  fill: #ffd265;
+}
+
+.ratingNumber {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.reviewCount {
+  color: #aab2c5;
+  font-size: 0.9rem;
+}
+
+.genreBadge {
+  margin-left: auto;
+  background: rgba(255, 210, 101, 0.1);
+  color: #ffd265;
+  border: 1px solid rgba(255, 210, 101, 0.3);
+  font-weight: 500;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* ---------- Tabs Section ---------- */
+.tabsSection {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.tabList {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 2rem;
+}
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+
+.synopsis {
+  color: #aab1c5;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.subTitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #ffd265;
+}
+
+.castList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.movieDetailsCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  backdrop-filter: blur(8px);
+}
+
+.detailList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detailList div {
+  display: flex;
+  justify-content: space-between;
+  color: #aab2c5;
+}
+
+.detailList span:first-child {
+  color: #fff;
+}
+
+/* ---------- Reviews Section ---------- */
+.noReviews {
+  text-align: center;
+  color: #aab2c5;
+  padding: 3rem 1rem;
+}
+
+.reviewList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ---------- Write Review ---------- */
+.reviewFormContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 1rem;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.reviewForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ratingStars {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.starButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.2s ease;
+}
+
+.starButton:hover {
+  transform: scale(1.2);
+}
+
+.starFilled {
+  color: #ffd265;
+  fill: #ffd265;
+}
+
+.starEmpty {
+  color: #2a2d3a;
+}
+
+.formButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .heroInner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .poster {
+    width: 140px;
+    height: 200px;
+  }
+
+  .movieTitle {
+    font-size: 2rem;
+  }
+
+  .overviewGrid {
+    grid-template-columns: 1fr;
+  }
+}

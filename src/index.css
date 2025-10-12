@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* TrustView Design System - Netflix-inspired movie platform */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    /* Core Cinema Theme - Dark Mode First */
+    --background: 220 13% 8%;           /* Deep charcoal */
+    --foreground: 210 40% 98%;          /* Near white */
+    
+    --surface: 220 13% 12%;             /* Slightly lighter surface */
+    --surface-elevated: 220 13% 16%;     /* Card backgrounds */
+    
+    --card: 220 13% 12%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 220 13% 10%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Brand Colors */
+    --primary: 217 91% 60%;             /* Electric Blue */
+    --primary-foreground: 210 40% 98%;
+    --primary-muted: 217 91% 45%;       /* Darker blue */
+    
+    --gold: 45 93% 58%;                 /* Premium Gold */
+    --gold-foreground: 220 13% 8%;
+    
+    --secondary: 220 13% 16%;
+    --secondary-foreground: 210 40% 98%;
+    
+    --muted: 220 9% 20%;
+    --muted-foreground: 215 20.2% 65.1%;
+    
+    --accent: 217 91% 60%;              /* Same as primary */
+    --accent-foreground: 210 40% 98%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --success: 142 76% 36%;             /* Forest green */
+    --success-foreground: 210 40% 98%;
+    
+    --warning: 45 93% 58%;              /* Gold warning */
+    --warning-foreground: 220 13% 8%;
+    
+    /* Interactive Elements */
+    --border: 220 13% 20%;
+    --input: 220 13% 16%;
+    --ring: 217 91% 60%;
+    
+    --radius: 0.75rem;
+    
+    /* Custom Cinema Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60%), hsl(45 93% 58%));
+    --gradient-card: linear-gradient(145deg, hsl(220 13% 14%), hsl(220 13% 18%));
+    --gradient-overlay: linear-gradient(180deg, transparent, hsl(220 13% 8% / 0.8));
+    
+    /* Shadows */
+    --shadow-movie-card: 0 10px 30px -10px hsl(220 13% 4% / 0.4);
+    --shadow-elevated: 0 20px 50px -10px hsl(220 13% 4% / 0.6);
+    --shadow-glow: 0 0 40px hsl(217 91% 60% / 0.3);
+    
+    /* Animation Curves */
+    --ease-cinema: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --sidebar-background: 220 13% 10%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 220 13% 16%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 13% 20%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+/* @layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+} */
+
+@layer components {
+  /* Cinema-specific utility classes */
+  .movie-card-shadow {
+    box-shadow: var(--shadow-movie-card);
+  }
+  
+  .elevated-shadow {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .glow-effect {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .gradient-overlay {
+    background: var(--gradient-overlay);
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.6s var(--ease-cinema) forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.8s var(--ease-cinema) forwards;
+  }
+  
+  .animate-movie-hover {
+    transition: all 0.3s var(--ease-cinema);
+  }
+  
+  .animate-movie-hover:hover {
+    transform: translateY(-8px) scale(1.02);
+  }
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(40px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+

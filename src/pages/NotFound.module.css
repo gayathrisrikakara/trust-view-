@@ -1,0 +1,105 @@
+/* NotFound.module.css
+   Elegant 404 page with cinematic gradient and smooth transitions
+*/
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 20%, rgba(63, 94, 251, 0.15), transparent 40%),
+              radial-gradient(circle at 80% 90%, rgba(255, 210, 80, 0.12), transparent 50%),
+              linear-gradient(180deg, #0b1220 0%, #0a0b10 80%);
+  overflow: hidden;
+  color: #e7ebf3;
+  position: relative;
+}
+
+.card {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  animation: fadeUp 0.6s ease-out forwards;
+}
+
+.errorCode {
+  font-size: 6rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #3b5efb, #ffd265);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(63, 94, 251, 0.3);
+  animation: pulse 3s infinite ease-in-out;
+  margin-bottom: 0.5rem;
+}
+
+.message {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
+
+.subtext {
+  color: #aab1c5;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.path {
+  color: #ffd265;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.homeButton {
+  background: linear-gradient(90deg, #3b5efb, #ffd265);
+  color: #0a0b10;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 20px rgba(63, 94, 251, 0.25);
+}
+
+.homeButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(63, 94, 251, 0.35), 0 0 30px rgba(255, 210, 101, 0.25);
+  background: linear-gradient(90deg, #3b5efb, #ffca5f);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(63, 94, 251, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(255, 210, 101, 0.4));
+  }
+}
+
+@media (min-width: 768px) {
+  .errorCode {
+    font-size: 7rem;
+  }
+  .card {
+    padding: 4rem 3rem;
+  }
+}
